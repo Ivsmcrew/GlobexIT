@@ -1,0 +1,21 @@
+<html>
+<head>
+    <title>Список сотрудников</title>
+</head>
+<body>
+    <h1>Сотрудники:</h1>
+    <pre>
+		<%
+			// Получаем всех сотрудников из таблицы collaborators
+			arr = XQuery("for $c in collaborators return $c/fullname");
+
+			// Проходим по массиву arr и выводим каждое ФИО с новой строки
+			for (i = 0; i < arr.length; i++) {
+		%>
+			<%= arr[i] %>
+		<%
+			}
+		%>
+    </pre>
+</body>
+</html>

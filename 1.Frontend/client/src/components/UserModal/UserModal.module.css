@@ -1,0 +1,64 @@
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(188,195,208,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal {
+	box-sizing: border-box;
+  background: white;
+  padding: 25px;
+	margin: 25px;
+  border-radius: 15px;
+  width: 500px;
+	box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+	display: flex;
+	flex-direction: column;
+	gap: 40px;
+}
+
+.modal h2 {
+	margin: 0px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.closeBtn {
+  border: none;
+  background: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.field {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  margin-bottom: 15px;
+	column-gap: 40px;
+	align-items: center;
+}
+
+.label {
+  font-weight: bold;
+  color: #444;
+}
+
+.value {
+  color: #8189A3;
+}
+
+.additional {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}

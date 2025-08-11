@@ -1,0 +1,41 @@
+.userCard {
+	box-sizing: border-box;
+	min-height: 250px;
+  padding: 25px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.userCard h2 {
+	margin: 0px;
+}
+
+.userCard:hover {
+  transform: scale(1.02);
+}
+
+.userAddress {
+	margin-top: 25px;
+	font-style: normal;
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+.addressFeature {
+	margin: 0px;
+	display: flex;
+	align-items: center;
+	gap: 15px;
+	font-size: 14px;
+	color: #8189A3;
+}
+
+.icon {
+	width: 25px;
+	height: 25px;
+  pointer-events: none;
+}

@@ -1,0 +1,11 @@
+.appContainer {
+  padding: 64px 80px;
+  font-family: sans-serif;
+}
+
+.userGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
